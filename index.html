@@ -1,0 +1,132 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Will_You_Be_My_Valentine</title>
+  <style>
+    body {
+      background-color: #fff0f5;
+      font-family: sans-serif;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding-bottom: 50px;
+    }
+
+    .text {
+      color: #ff69b4;
+      font-size: 300%;
+      text-align: center;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    img {
+      width: 500px;
+      border-radius: 20px; /* Aby obrázky mìly hezké rohy */
+    }
+
+    .tlacitka-container {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 15px 40px;
+      font-size: 24px;
+      font-weight: bold;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+    }
+
+    .btn-ano {
+      background-color: #ff69b4;
+      color: white;
+    }
+
+    .btn-ne {
+      background-color: #bdc3c7;
+      color: white;
+    }
+
+    /* --- STYL PRO POPUP OKNO (MODAL) --- */
+    .modal-pozadi {
+      display: none; /* Schované */
+      position: fixed;
+      z-index: 99;
+      left: 0; top: 0; width: 100%; height: 100%;
+      background-color: rgba(0,0,0,0.6); /* Ztmavení okolí */
+    }
+
+    .modal-obsah {
+      background-color: white;
+      margin: 10% auto;
+      padding: 30px;
+      border: 5px solid #ff69b4;
+      border-radius: 30px;
+      width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .zavrit-btn {
+      background: #ff69b4; color: white; border: none;
+      padding: 10px 25px; border-radius: 20px; cursor: pointer;
+      font-weight: bold; margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="valentynka-radek">
+    <p class="text">Will You Be My Valentine?</p>
+  </div>
+
+  <div class="valentynka-radek">
+    <img id="obrazek" src="">
+  </div>
+
+  <div class="tlacitka-container">
+    <button class="btn btn-ano" onclick="prijato()">ANO</button>
+    <button class="btn btn-ne" onclick="odmitnuto()">NE</button>
+  </div>
+
+  <div id="mojeModal" class="modal-pozadi">
+    <div class="modal-obsah">
+      <h2 style="color: #ff1493;">YAAAASSSSS!!!!</h2>
+      <p style="font-size: 20px;">Love you baby giirrll!</p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-szoJhhWh_Kz9hMMkE-Y041L148mQBZP85w&s" style="width: 200px;">
+      <br>
+      <button class="zavrit-btn" onclick="zavritModal()">close</button>
+    </div>
+  </div>
+
+  <script>
+    function prijato() {
+      document.getElementById('obrazek').src = "https://i.chzbgr.com/full/9065659136/h3480299D/flower-dog-nose";
+      // Zobrazíme hezké okno
+      document.getElementById('mojeModal').style.display = "block";
+    }
+
+    function odmitnuto() {
+      document.getElementById('obrazek').src = "https://media.tenor.com/WPVDmrCGWlMAAAAe/soucis.png";
+    }
+
+    function zavritModal() {
+      document.getElementById('mojeModal').style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
